@@ -1,329 +1,195 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=320&color=0:F7DF1E,50:FFD500,100:111111&text=JULIO%20CESAR%20VIANA&fontColor=000000&fontSize=52&fontAlignY=38&desc=Backend%20Developer%20%7C%20Cybersecurity%20Enthusiast%20%7C%20Building%20the%20Future&descAlignY=58&animation=fadeIn"/>
+<img src="assets/header.svg" width="100%" alt="Julio Cesar Viana — Full Stack Developer (Node.js), founder of FixFlow" />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=24&duration=2800&pause=900&color=F7DF1E&center=true&vCenter=true&width=900&lines=%3E+BOOTING+AI+SYSTEM...;%3E+LOADING+MODULES...;%3E+AUTHENTICATING+USER...;%3E+WELCOME+JULIO+CESAR+VIANA;%3E+BACKEND+DEVELOPER;%3E+CYBERSECURITY+STUDENT;%3E+SYSTEM+ONLINE"/>
+<br />
 
-<br>
-
-<img src="https://komarev.com/ghpvc/?username=JulioCesarViana20&label=VISITORS&color=F7DF1E&style=for-the-badge"/>
-
-<img src="https://img.shields.io/github/followers/JulioCesarViana20?style=for-the-badge&color=F7DF1E&labelColor=111111"/>
-
-<img src="https://img.shields.io/github/stars/JulioCesarViana20?style=for-the-badge&color=F7DF1E&labelColor=111111"/>
+<a href="https://github.com/JulioCesarViana20"><img src="assets/social/github.svg" height="40" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/julio-cesar-582632360/"><img src="assets/social/linkedin.svg" height="40" alt="LinkedIn" /></a>
+<a href="https://www.instagram.com/julio_3zar/"><img src="assets/social/instagram.svg" height="40" alt="Instagram" /></a>
+<a href="https://juliocesarvianaportifolio.me"><img src="assets/social/portfolio.svg" height="40" alt="Portfolio" /></a>
+<a href="mailto:juliotech520@gmail.com"><img src="assets/social/email.svg" height="40" alt="Email" /></a>
 
 </div>
 
----
+<br />
 
-# <img width="28" src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif"> AI CORE
+<img src="assets/sections/about.svg" width="100%" alt="About me" />
 
-```text
-██████████████████████████████████████████████
+<img src="assets/about.svg" width="100%" alt="Terminal: Julio Cesar Viana, Full Stack Developer (Node.js) from Goiânia, Brazil. Focus on back-end, APIs, databases and cybersecurity. Portuguese (native), English (B2). Open to jobs and freelance work." />
 
-INITIALIZING AI CORE...
+Hi! I'm **Julio**, a developer from Goiânia, Brazil. I like building web systems that solve real problems for real businesses: from the server and the database to the screen the user sees.
 
-Loading JavaScript Engine............. OK
-Loading Node Runtime................. OK
-Loading Security Modules............. OK
-Connecting GitHub.................... OK
-Loading Projects..................... OK
+Today my main project is **[FixFlow](https://fixflow.app.br)**, a management SaaS for small businesses. I created it on my own and I keep it running in production. I take care of the product, the database, the payments and the deploys, and I write the code with the help of AI tools like Claude Code.
 
-STATUS  : ONLINE
-VERSION : 2.0
-USER    : Julio Cesar Viana
-MODE    : DEVELOPMENT
+I'm also studying **cybersecurity** and **Python**, because I want to build software that is useful *and* safe.
 
-██████████████████████████████████████████████
-```
+<br />
 
----
+<img src="assets/sections/featured.svg" width="100%" alt="Featured project" />
 
-# 👨‍💻 ABOUT ME
-
-```yaml
-Name: Julio Cesar Viana
-
-Role:
-  Backend Developer
-
-Currently Learning:
-  • Node.js
-  • Python
-  • Cybersecurity
-  • React
-
-Passion:
-  Building modern systems,
-  solving real problems and
-  continuously learning.
-
-Mission:
-  Become an excellent Backend
-  Developer and Cybersecurity
-  Professional.
-```
-
----
-
-# 🧠 KNOWLEDGE BASE
-
-## 🌐 Front-End
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=html" height="65"/>
-
-<img src="https://skillicons.dev/icons?i=css" height="65"/>
-
-<img src="https://skillicons.dev/icons?i=js" height="65"/>
-
-</p>
-
----
-
-## ⚙️ Back-End
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=nodejs" height="65"/>
-
-<img src="https://skillicons.dev/icons?i=python" height="65"/>
-
-</p>
-
----
-
-## 🔐 Cybersecurity
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=linux" height="65"/>
-
-<img src="https://skillicons.dev/icons?i=bash" height="65"/>
-
-<br><br>
-
-</p>
-
----
-
-## 🛠 TOOLS
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=vscode,git,github,npm,vercel,render,mysql"/>
-
-</p>
-
----
-
-<div align="center">
-
-```text
-┌───────────────────────────────────────────────────────────────┐
-│                                                               │
-│  NEXT MODULE TO LOAD...                                       │
-│                                                               │
-│  ► Featured Projects                                          │
-│  ► GitHub Analytics                                           │
-│  ► Trophies                                                   │
-│  ► Snake Animation                                            │
-│  ► Social Network                                             │
-│                                                               │
-└───────────────────────────────────────────────────────────────┘
-```
-
-</div>
-
-
----
-
-# 🚀 FEATURED PROJECTS
-
-<div align="center">
+<a href="https://fixflow.app.br"><img src="assets/projects/fixflow.png" width="100%" alt="FixFlow dashboard with demo data: revenue, profit, sales, charts and alerts" /></a>
 
 <table>
 <tr>
+<td width="58%" valign="top">
 
-<td width="50%" valign="top">
+<h3>⚡ FixFlow</h3>
 
-# 🌎 Tuba Brasil
+<img src="assets/buttons/production.svg" height="30" alt="In production" />
 
+A management platform for small businesses. Everything a store needs in one place, so the owner can stop using paper and spreadsheets.
 
-### Sistema Web completo
-
-> Plataforma moderna desenvolvida para oferecer uma experiência rápida, organizada e responsiva.
-
-### Principais recursos
-
-- ⚡ Backend em Node.js
-- 🎨 Interface moderna
-- 💳 Integração com Mercado Pago
-- 📱 Responsivo
-- ☁️ Deploy online
-
-<p align="center">
-
-<a href="https://github.com/JulioCesarViana20/Tuba-Brasil">
-<img src="https://img.shields.io/badge/Repository-FFD500?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
-
-<a href="https://tuba-brasil.onrender.com">
-<img src="https://img.shields.io/badge/Live_Demo-111111?style=for-the-badge&logo=googlechrome&logoColor=FFD500"/>
-</a>
-
-</p>
+- 📋 Orders, customers, sales, purchases, stock and finances
+- 📊 Reports and a team area with permissions
+- 🎙️ Add items just by talking (voice + AI)
+- 🏦 Bank statement import with AI
+- 💳 Plans and subscriptions with Mercado Pago
+- 🌎 Available in Portuguese, English and Spanish
 
 </td>
+<td width="42%" valign="top">
 
-<td width="50%" valign="top">
+<h3>🧰 Built with</h3>
 
-# 💼 Portfolio
+<code>JavaScript</code> <code>Vite</code> <code>Node.js</code>
+<code>Mercado&nbsp;Pago</code> <code>Resend</code> <code>Groq</code>
+<code>Claude&nbsp;API</code> <code>Render</code>
 
+<br />
 
-
-### Meu Portfólio
-
-> Um portfólio futurista criado para apresentar meus projetos, tecnologias e evolução como desenvolvedor.
-
-### Destaques
-
-- 🚀 Interface Premium
-- ⚡ Alto desempenho
-- 📱 Responsivo
-- 🎨 Design moderno
-
-<p align="center">
-
-<a href="https://github.com/JulioCesarViana20/Portfolio">
-<img src="https://img.shields.io/badge/Repository-FFD500?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
-
-<a href="https://juliocesarviana20.github.io/Portfolio/">
-<img src="https://img.shields.io/badge/Website-111111?style=for-the-badge&logo=googlechrome&logoColor=FFD500"/>
-</a>
-
-</p>
+<a href="https://fixflow.app.br"><img src="assets/buttons/live.svg" height="34" alt="Live demo" /></a>
+<img src="assets/buttons/private.svg" height="34" alt="Private code" />
 
 </td>
-
 </tr>
 </table>
 
----
+<br />
 
-# 📊 GITHUB ANALYTICS
+<img src="assets/sections/projects.svg" width="100%" alt="More projects" />
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/JulioCesarViana20/InglesSemFronteiras"><img src="assets/projects/ingles-sem-fronteiras.png" width="100%" alt="Inglês Sem Fronteiras website" /></a>
+
+<h3>🌍 Inglês Sem Fronteiras</h3>
+
+<img src="assets/buttons/development.svg" height="28" alt="In development" />
+
+Website for an English school, with private portals for students, parents and staff: slides, homework, grades and tuition tracking.
+
+<sub><b>Next.js · TypeScript · Tailwind · Supabase · Resend</b></sub>
+
+<a href="https://github.com/JulioCesarViana20/InglesSemFronteiras"><img src="assets/buttons/code.svg" height="34" alt="Source code" /></a>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://juliocesarvianaportifolio.me"><img src="assets/projects/portfolio.png" width="100%" alt="Julio Cesar's portfolio website" /></a>
+
+<h3>💼 Portfolio</h3>
+
+<img src="assets/buttons/production.svg" height="28" alt="Online" />
+
+My personal website, with a 3D scene, light and dark themes and a mobile-first layout. No framework and no build step.
+
+<sub><b>HTML · CSS · JavaScript · Three.js · GSAP</b></sub>
+
+<a href="https://juliocesarvianaportifolio.me"><img src="assets/buttons/live.svg" height="34" alt="Live demo" /></a>
+<a href="https://github.com/JulioCesarViana20/Portfolio"><img src="assets/buttons/code.svg" height="34" alt="Source code" /></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://connectlifeeletronics.onrender.com/"><img src="assets/projects/connect-life.png" width="100%" alt="Connect Life online store" /></a>
+
+<h3>📱 Connect Life</h3>
+
+Online store for smartphones and accessories, with product pages, a shopping cart and checkout with Mercado Pago.
+
+<sub><b>Node.js · Express · Mercado Pago · HTML · CSS</b></sub>
+
+<a href="https://connectlifeeletronics.onrender.com/"><img src="assets/buttons/live.svg" height="34" alt="Live demo" /></a>
+<a href="https://github.com/JulioCesarViana20/ConnectLifeEletronics"><img src="assets/buttons/code.svg" height="34" alt="Source code" /></a>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://tuba-brasil.onrender.com/"><img src="assets/projects/tuba-brasil.png" width="100%" alt="Tuba Brasil clothing store" /></a>
+
+<h3>🦈 Tuba Brasil</h3>
+
+Clothing store with a catalog, cart, Pix and card payments, and an admin panel to manage the products.
+
+<sub><b>Node.js (no framework) · Mercado Pago · node:test</b></sub>
+
+<a href="https://tuba-brasil.onrender.com/"><img src="assets/buttons/live.svg" height="34" alt="Live demo" /></a>
+<a href="https://github.com/JulioCesarViana20/Tuba-Brasil"><img src="assets/buttons/code.svg" height="34" alt="Source code" /></a>
+
+</td>
+</tr>
+</table>
+
+> [!NOTE]
+> Connect Life and Tuba Brasil run on Render's free plan, so the first visit can take about 30 seconds to load.
+
+#### 🧪 Smaller projects and studies
+
+| Project | What it does | Links |
+| :-- | :-- | :-- |
+| **PDFtransformer** | Turns images into a PDF right in the browser (jsPDF), plus a Python version | [demo](https://juliocesarviana20.github.io/PDFtransformer/) · [code](https://github.com/JulioCesarViana20/PDFtransformer) |
+| **shopping-cart-on-terminal** | A shopping cart that runs in the terminal: add, remove and calculate the total | [code](https://github.com/JulioCesarViana20/shopping-cart-on-terminal) |
+| **Pokedex** | Pokémon list using the PokeAPI (DIO course) | [demo](https://juliocesarviana20.github.io/Pokedex/) · [code](https://github.com/JulioCesarViana20/Pokedex) |
+| **mario-kart** | A Mario Kart race simulated in the terminal with Node.js | [code](https://github.com/JulioCesarViana20/mario-kart) |
+
+<br />
+
+<img src="assets/sections/stack.svg" width="100%" alt="Tech stack" />
+
+<img src="assets/stack.svg" width="100%" alt="Daily use: JavaScript, Node.js, HTML, CSS, Git, GitHub, VS Code. Also used: Express, Vite, Python, MySQL, Vercel, GitHub Actions. Learning now: TypeScript, Next.js, React, Tailwind, Supabase, Linux, Bash." />
+
+<br />
+
+<img src="assets/sections/now.svg" width="100%" alt="Right now" />
+
+- 🔨 **Building:** new FixFlow features, based on feedback from real customers
+- 📚 **Learning:** cybersecurity, Python, TypeScript and Next.js
+- 🎓 **Courses:** JavaScript and Programming Logic (DIO) · game development and programming basics (Ctrl+Play)
+- 🌎 **Languages:** Portuguese (native) · English (B2, upper-intermediate)
+- 💼 **Open to:** jobs (CLT / PJ) and freelance projects
+- ⚡ **Fun fact:** my code runs on Monster energy drinks
+
+<br />
+
+<img src="assets/sections/activity.svg" width="100%" alt="GitHub activity" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JulioCesarViana20/JulioCesarViana20/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JulioCesarViana20/JulioCesarViana20/output/snake-light.svg" />
+  <img src="https://raw.githubusercontent.com/JulioCesarViana20/JulioCesarViana20/output/snake-dark.svg" width="100%" alt="A yellow snake eating my GitHub contributions" />
+</picture>
+
+<br />
+
+<img src="assets/sections/contact.svg" width="100%" alt="Let's connect" />
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=JulioCesarViana20&show_icons=true&theme=transparent&hide_border=true&icon_color=FFD500&title_color=FFD500&text_color=ffffff"/>
+I'm always happy to talk about projects, jobs or freelance work. Send me a message! 👋
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JulioCesarViana20&layout=compact&theme=transparent&hide_border=true&title_color=FFD500&text_color=ffffff"/>
+<a href="https://www.linkedin.com/in/julio-cesar-582632360/"><img src="assets/social/linkedin.svg" height="40" alt="LinkedIn" /></a>
+<a href="mailto:juliotech520@gmail.com"><img src="assets/social/email.svg" height="40" alt="Email" /></a>
+<a href="https://juliocesarvianaportifolio.me"><img src="assets/social/portfolio.svg" height="40" alt="Portfolio" /></a>
 
-</div>
+<br /><br />
 
-<br>
+<img src="assets/footer.svg" width="100%" alt="Great software isn't just built. It's engineered." />
 
-<div align="center">
-
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com?user=JulioCesarViana20&theme=transparent&hide_border=true&ring=FFD500&fire=FFD500&currStreakLabel=FFD500&sideLabels=ffffff&dates=ffffff"/>
-
-</div>
-
----
-
-# 📈 ACTIVITY GRAPH
-
-<div align="center">
-
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=JulioCesarViana20&bg_color=000000&color=FFD500&line=FFD500&point=FFFFFF&area=true&hide_border=true"/>
-
-</div>
-
----
-
-# 🏆 GITHUB TROPHIES
-
-<div align="center">
-
-comming soon
-
-</div>
-
----
-
-# 🐍 CONTRIBUTION SNAKE
-
-<div align="center">
-
-comming soon
-
-</div>
-
----
-
-# 🌐 CONNECT WITH ME
-
-<div align="center">
-
-<a href="https://github.com/JulioCesarViana20">
-
-<img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=FFD500"/>
-
-</a>
-
-<a href="https://www.linkedin.com/in/julio-cesar-582632360?utm_source=share_via&utm_content=profile&utm_medium=member_android">
-
-<img src="https://img.shields.io/badge/LinkedIn-FFD500?style=for-the-badge&logo=linkedin&logoColor=000000"/>
-
-</a>
-
-<a href="https://instagram.com/julio_3zar">
-
-<img src="https://img.shields.io/badge/Instagram-111111?style=for-the-badge&logo=instagram&logoColor=FFD500"/>
-
-</a>
-
-</div>
-
----
-
-# ⚡ SYSTEM STATUS
-
-```text
-╔════════════════════════════════════════════╗
-
- AI CORE.....................ONLINE
-
- Backend.....................ACTIVE
-
- Cybersecurity...............ACTIVE
-
- Portfolio...................ONLINE
-
- Tuba Brasil.................ONLINE
-
- Learning....................RUNNING
-
- Monster......................██████████ 100%
-
- Motivation..................██████████ 100%
-
- Build Status................SUCCESS
-
- Last Update.................NOW
-
-╚════════════════════════════════════════════╝
-```
-
----
-
-<div align="center">
-
-## "Great software isn't just built.
-## It's engineered."
-
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=170&color=0:111111,50:FFD500,100:111111"/>
+<sub>Every image here lives in this repository and is rebuilt by GitHub Actions, so nothing breaks when an outside service goes down.</sub>
 
 </div>
