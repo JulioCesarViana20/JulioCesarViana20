@@ -1,0 +1,55 @@
+# Builds every image of the README (header, cards, buttons and project
+# screenshots) with scripts/build_assets.py and saves it in assets/.
+# Runs when the script changes, or by hand in the Actions tab.
+name: Build README images
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - ".github/workflows/build-assets.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-assets
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install tools
+        run: |
+          pip install playwright pillow fonttools brotli
+          python -m playwright install --with-deps chromium
+
+      - name: Build images
+        run: python scripts/build_assets.py
+
+      - name: Save images
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+          else
+            git commit -m "chore: rebuild README images"
+            git pull --rebase
+            git push
+          fi
