@@ -5,7 +5,7 @@
 <br />
 
 <a href="https://github.com/JulioCesarViana20"><img src="assets/social/github.svg" height="40" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/julio-cesar-582632360/"><img src="assets/social/linkedin.svg" height="40" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/juliocesarvianadev/"><img src="assets/social/linkedin.svg" height="40" alt="LinkedIn" /></a>
 <a href="https://www.instagram.com/julio_3zar/"><img src="assets/social/instagram.svg" height="40" alt="Instagram" /></a>
 <a href="https://juliocesarvianaportifolio.me"><img src="assets/social/portfolio.svg" height="40" alt="Portfolio" /></a>
 <a href="mailto:juliotech520@gmail.com"><img src="assets/social/email.svg" height="40" alt="Email" /></a>
@@ -20,7 +20,7 @@
 
 Hi! I'm **Julio**, a developer from Goiânia, Brazil. I like building web systems that solve real problems for real businesses: from the server and the database to the screen the user sees.
 
-Today my main project is **[FixFlow](https://fixflow.app.br)**, a management SaaS for small businesses. I created it on my own and I keep it running in production. I take care of the product, the database, the payments and the deploys, and I write the code with the help of AI tools like Claude Code.
+Today my main project is **[FixFlow](https://fixflow.app.br)**, a management SaaS for small businesses. I created it on my own and I keep it running in production. I take care of the product, the database, the payments and the deploys.
 
 I'm also studying **cybersecurity** and **Python**, because I want to build software that is useful *and* safe.
 
@@ -73,7 +73,7 @@ A management platform for small businesses. Everything a store needs in one plac
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/JulioCesarViana20/InglesSemFronteiras"><img src="assets/projects/ingles-sem-fronteiras.png" width="100%" alt="Inglês Sem Fronteiras website" /></a>
+<a href="https://ingles-sem-fronteiras.vercel.app/"><img src="assets/projects/ingles-sem-fronteiras.png" width="100%" alt="Inglês Sem Fronteiras website" /></a>
 
 <h3>🌍 Inglês Sem Fronteiras</h3>
 
@@ -83,7 +83,8 @@ Website for an English school, with private portals for students, parents and st
 
 <sub><b>Next.js · TypeScript · Tailwind · Supabase · Resend</b></sub>
 
-<a href="https://github.com/JulioCesarViana20/InglesSemFronteiras"><img src="assets/buttons/code.svg" height="34" alt="Source code" /></a>
+<a href="https://ingles-sem-fronteiras.vercel.app/"><img src="assets/buttons/live.svg" height="34" alt="Live demo" /></a>
+<img src="assets/buttons/private.svg" height="34" alt="Private code" />
 
 </td>
 <td width="50%" valign="top">
@@ -129,7 +130,7 @@ Clothing store with a catalog, cart, Pix and card payments, and an admin panel t
 <sub><b>Node.js (no framework) · Mercado Pago · node:test</b></sub>
 
 <a href="https://tuba-brasil.onrender.com/"><img src="assets/buttons/live.svg" height="34" alt="Live demo" /></a>
-<a href="https://github.com/JulioCesarViana20/Tuba-Brasil"><img src="assets/buttons/code.svg" height="34" alt="Source code" /></a>
+<img src="assets/buttons/private.svg" height="34" alt="Private code" />
 
 </td>
 </tr>
@@ -182,7 +183,7 @@ Clothing store with a catalog, cart, Pix and card payments, and an admin panel t
 
 I'm always happy to talk about projects, jobs or freelance work. Send me a message! 👋
 
-<a href="https://www.linkedin.com/in/julio-cesar-582632360/"><img src="assets/social/linkedin.svg" height="40" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/juliocesarvianadev/"><img src="assets/social/linkedin.svg" height="40" alt="LinkedIn" /></a>
 <a href="mailto:juliotech520@gmail.com"><img src="assets/social/email.svg" height="40" alt="Email" /></a>
 <a href="https://juliocesarvianaportifolio.me"><img src="assets/social/portfolio.svg" height="40" alt="Portfolio" /></a>
 
