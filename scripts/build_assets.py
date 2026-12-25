@@ -557,7 +557,7 @@ STACK = [
         ("TypeScript", "TypeScript"), ("NextJS-Dark", "Next.js"), ("React-Dark", "React"),
         ("TailwindCSS-Dark", "Tailwind"), ("Supabase-Dark", "Supabase"), ("Linux-Dark", "Linux"), ("Bash-Dark", "Bash")]),
 ]
-INTEGRATIONS = ["Mercado Pago", "Resend", "Groq", "Claude API", "Claude Code", "Render"]
+INTEGRATIONS = ["Mercado Pago", "Resend", "Groq", "Claude API", "Render"]
 
 
 def build_stack():
